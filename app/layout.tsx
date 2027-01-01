@@ -6,6 +6,7 @@ import Header from "@/components/header";
 import ThemeSync from "@/components/theme";
 import { THEME_STORAGE_KEY } from "@/constants/key";
 import Footer from "@/components/footer/index";
+import AuthSync from "@/components/auth/index";
 
 export const metadata: Metadata = {
   title: {
@@ -40,6 +41,7 @@ export default function RootLayout({
       </head>
       <body className="flex min-h-dvh flex-col">
         <ThemeSync />
+        <AuthSync />
         <Header />
         <main className="mx-auto w-full max-w-7xl flex-1 px-4.5 py-6 md:px-7">
           {children}
