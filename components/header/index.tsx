@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { DEFAULT_SERVER_PATH } from "@/constants/server";
 import HeaderNavigation from "./navigation";
+import LoginButton from "./login-button/index";
 
 const Header = () => {
   return (
@@ -14,6 +15,7 @@ const Header = () => {
         </Link>
 
         <HeaderNavigation />
+        <LoginButton />
       </div>
     </header>
   );
