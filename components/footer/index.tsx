@@ -7,7 +7,7 @@ const Footer = () => {
         <div className="space-y-1">
           <div className="flex items-center gap-3 pt-2">
             <span>© 2027 · HYE0N1127 · All right reserved</span>
-            {/* /privacy 페이지를 만들면 여기에 개인정보처리방침 링크를 넣는다. */}
+            {/* /privacy 페이지를 만들면 여기에 개인정보처리방침 링크를 넣습니다. */}
             <a
               href="mailto:dev.hyeonbin@gmail.com"
               className="underline-offset-4 hover:text-wh-ink hover:underline"

@@ -6,6 +6,7 @@ import Header from "@/components/header";
 import ThemeSync from "@/components/theme";
 import { THEME_STORAGE_KEY } from "@/constants/key";
 import Footer from "@/components/footer/index";
+import AuthSync from "@/components/auth/index";
 
 export const metadata: Metadata = {
   title: {
@@ -24,7 +25,6 @@ export default function RootLayout({
   return (
     <html lang="ko" className="antialiased" suppressHydrationWarning>
       <head>
-        {/* 화면이 그려지기 전에 테마를 정해서 깜빡이지 않게 한다. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -40,6 +40,7 @@ export default function RootLayout({
       </head>
       <body className="flex min-h-dvh flex-col">
         <ThemeSync />
+        <AuthSync />
         <Header />
         <main className="mx-auto w-full max-w-7xl flex-1 px-4.5 py-6 md:px-7">
           {children}

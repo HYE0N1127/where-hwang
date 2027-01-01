@@ -8,7 +8,7 @@ type ThemeStore = {
   setTheme: (theme: Theme) => void;
 };
 
-// persist가 theme을 localStorage에 저장하고, 다시 들어왔을 때 꺼내 온다.
+// persist가 theme을 localStorage에 저장하고, 다시 들어왔을 때 꺼내 옵니다.
 export const useThemeStore = create<ThemeStore>()(
   persist(
     (set) => ({
