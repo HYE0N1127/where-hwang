@@ -8,7 +8,7 @@ type Props = {
   params: Promise<{ server: string }>;
 };
 
-// 목록에 없는 서버 주소는 404로 보낸다.
+// 목록에 없는 서버 주소는 404로 보냅니다.
 export const dynamicParams = false;
 
 export const generateStaticParams = () => {

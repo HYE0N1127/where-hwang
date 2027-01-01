@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
 
-// 서버의 route handler에서 쓴다. 로그인 정보를 쿠키에서 읽고 쿠키에 저장한다.
+// 서버의 route handler에서 씁니다. 로그인 정보를 쿠키에서 읽고 쿠키에 저장합니다.
 export const createClient = async () => {
   const cookieStore = await cookies();
 

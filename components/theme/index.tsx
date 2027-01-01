@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { useThemeStore } from "@/stores/theme";
 
-// store의 theme을 <html class="dark">에 반영한다. 화면에는 아무것도 그리지 않는다.
+// store의 theme을 <html class="dark">에 반영합니다. 화면에는 아무것도 그리지 않습니다.
 const ThemeSync = () => {
   const theme = useThemeStore((state) => state.theme);
 

@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* 다크 모드는 기기 설정이 아니라 <html class="dark">를 따른다. */
+/* 다크 모드는 기기 설정이 아니라 <html class="dark">를 따릅니다. */
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {

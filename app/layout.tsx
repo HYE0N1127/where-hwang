@@ -25,7 +25,6 @@ export default function RootLayout({
   return (
     <html lang="ko" className="antialiased" suppressHydrationWarning>
       <head>
-        {/* 화면이 그려지기 전에 테마를 정해서 깜빡이지 않게 한다. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
