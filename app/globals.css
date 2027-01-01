@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* 다크 모드는 기기 설정이 아니라 <html class="dark">를 따른다. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --wh-page: #f3f5f8; /* 페이지 바탕 */
+  --wh-card: #ffffff; /* 카드, 상단 바 */
+  --wh-ink: #101a28; /* 본문 글자 */
+  --wh-muted: #566374; /* 보조 글자 */
+  --wh-line: #e7ebf0; /* 구분선 */
+  --wh-soft: #f3f5f8; /* 옅은 버튼 */
+  --wh-soft-hover: #e6eaf0; /* 옅은 버튼 hover */
+  --wh-primary: #1463e6; /* 주요 버튼 */
+  --wh-primary-hover: #0f52c4;
+  --wh-on-primary: #ffffff; /* 주요 버튼 글자 */
+  --wh-gold: #f7b01e; /* 남은 시간, 떠 있는 해역 */
+}
+
+.dark {
+  --wh-page: #0d1219;
+  --wh-card: #171e28;
+  --wh-ink: #f0f4f9;
+  --wh-muted: #a3b0c0;
+  --wh-line: #242e3b;
+  --wh-soft: #212a36;
+  --wh-soft-hover: #2d3847;
+  --wh-primary: #5b9dff;
+  --wh-primary-hover: #7cb1ff;
+  --wh-on-primary: #07152b;
+  --wh-gold: #ffc53d;
+}
+
+@theme inline {
+  --color-wh-page: var(--wh-page);
+  --color-wh-card: var(--wh-card);
+  --color-wh-ink: var(--wh-ink);
+  --color-wh-muted: var(--wh-muted);
+  --color-wh-line: var(--wh-line);
+  --color-wh-soft: var(--wh-soft);
+  --color-wh-soft-hover: var(--wh-soft-hover);
+  --color-wh-primary: var(--wh-primary);
+  --color-wh-primary-hover: var(--wh-primary-hover);
+  --color-wh-on-primary: var(--wh-on-primary);
+  --color-wh-gold: var(--wh-gold);
+  --font-sans: "Pretendard Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+@layer base {
+  body {
+    background: var(--wh-page);
+    color: var(--wh-ink);
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--wh-primary);
+    outline-offset: 2px;
+  }
+}
